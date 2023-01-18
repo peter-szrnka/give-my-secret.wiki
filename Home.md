@@ -5,8 +5,15 @@ Give My Secret( or GMS) helps you to handle these text based passwords in one ap
 
 GMS provides a simple REST API that you can call with your other systems to query your secrets.
 
+# Main features
+- Text based secret/password/credential storage
+- REST API to query the secrets from your local instance
+- 4 supported database providers (PostgreSQL, MSSQL, MySQL, MariaDb)
+- 2 supported authentications (DB and LDAP)
+- 2 supported protocols (HTTPS and HTTP)
+
 # Ingredients
-All entity has it's own status, so if one of them is compromised, you can easily disable them
+All entity has it's own status, so if one of them is compromised, you can easily disable them.
 
 ## Keystore
 It will be used to encrypt your passwords. You can define multiple aliases in a keystore, so you can select different aliases for different secrets.
