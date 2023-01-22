@@ -1,3 +1,6 @@
+# Introduction
+The goal of this page is to collect all tasks that have to be implemented in the future.
+
 # High priority tasks
 ## Client libraries
 ### Java
@@ -13,7 +16,6 @@ https://medium.com/bb-tutorials-and-thoughts/how-to-write-and-publish-your-own-n
 
 
 ## Create comprehensive documentation with examples 
-
 - Create a runnable Java FX client with 
   - a file input that accepts 
   - a keystore
@@ -31,7 +33,19 @@ Implement a function that generates a keystore after the user clicks on a button
 ## Query all aliases from a keystore
 Create a function that queries the list of aliases from the input keystore file.
 
-TODO
+## Keystore downloader
+The goal of this new function is to let the users to download their keystore whenever they need it.
+
+## Data import/export function
+
+## API usage statistics
+Display diagrams regarding to API usage.
+
+## List user events on a new tab for admins
+Display user events on the user details page by adding a new tab.
+
+## Message cleanup job
+Implement a job that removes the messages older than a specific date.
 
 # Low priority tasks
 TODO
