@@ -36,6 +36,9 @@ Create a function that queries the list of aliases from the input keystore file.
 ## Keystore downloader
 The goal of this new function is to let the users to download their keystore whenever they need it.
 
+## API response caching
+TBD
+
 ## Data import/export function
 
 ## API usage statistics
@@ -48,4 +51,4 @@ Display user events on the user details page by adding a new tab.
 Implement a job that removes the messages older than a specific date.
 
 # Low priority tasks
-TODO
+TBD
