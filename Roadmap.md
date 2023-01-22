@@ -1,8 +1,37 @@
-# High priority tasks:
+# High priority tasks
+## Client libraries
+### Java
+Follow the instructions of https://docs.github.com/en/actions/publishing-packages/publishing-java-packages-with-maven 
+
+### Python
+Follow the instructions of 
+https://realpython.com/pypi-publish-python-package/ 
+
+### NodeJs
+Follow the instructions of 
+https://medium.com/bb-tutorials-and-thoughts/how-to-write-and-publish-your-own-npm-package-e18d1cafcaf3
+
+
+## Create comprehensive documentation with examples 
+
+- Create a runnable Java FX client with 
+  - a file input that accepts 
+  - a keystore
+  - url of the gms server
+  - Secret ID input
+  - Api key input
+- Finish the Use case documentations marked with TODO
+- Write a page about JKS and PKCS12 keystore, and how can we use them to encrypt the credentials
+- LDAP configuration
+
+# Medium priority tasks
+## Generate keystore function
+Implement a function that generates a keystore after the user clicks on a button on the UI.
+
+## Query all aliases from a keystore
+Create a function that queries the list of aliases from the input keystore file.
+
 TODO
 
-# Medium priority tasks:
-TODO
-
-# Low priority tasks:
+# Low priority tasks
 TODO
