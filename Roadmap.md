@@ -29,14 +29,11 @@ https://medium.com/bb-tutorials-and-thoughts/how-to-write-and-publish-your-own-n
 --- 
 
 # Medium priority tasks
-## Generate keystore function
-Implement a function that generates a keystore after the user clicks on a button on the UI.
 
-## Query all aliases from a keystore
-Create a function that queries the list of aliases from the input keystore file.
-
-## Keystore downloader
-The goal of this new function is to let the users to download their keystore whenever they need it.
+## Keystore enhancements
+- Generate keystore function: Implement a function that generates a keystore after the user clicks on a button on the UI.
+- Query all aliases from a keystore: Create a function that queries the list of aliases from the input keystore file.
+- Keystore downloader: The goal of this new function is to let the users to download their keystore whenever they need it.
 
 ## API response caching
 As a POC, caching should be implemented.
