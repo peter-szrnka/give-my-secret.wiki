@@ -3,7 +3,7 @@ The goal of this page is to collect all tasks that have to be implemented in the
 
 # High priority tasks
 ## Client libraries
-### Java
+### Java 🆗 
 Follow the instructions of https://docs.github.com/en/actions/publishing-packages/publishing-java-packages-with-maven 
 
 ### Python
