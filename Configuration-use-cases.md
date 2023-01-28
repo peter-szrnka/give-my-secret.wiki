@@ -14,8 +14,28 @@ TODO Continue
 You have to create a folder( ofc with the right permissions!) to store the keystores uploaded by your users. This folder will be passed to the Docker container as a property, so **no user data will be stored inside the GMS Docker container**.
 
 # DB based authentication with PostgreSQL database + HTTPS protocol
-TODO
+First, download the Docker image:
+
+> docker pull ghcr.io/peter-szrnka/give-my-secret:latest
+
+Download the following files:
+- [env-postgresql.txt](https://github.com/peter-szrnka/give-my-secret/blob/main/batch-files/db-authentication/env-postgresql.txt)
+- [docker-compose.yml](https://github.com/peter-szrnka/give-my-secret/blob/main/batch-files/db-authentication/docker-compose.yml)
+
+Open a command line and run the following command:
+
+> docker compose --env-file env-postgresql.txt -p give-my-secret up -d
 
 # LDAP based authentication with MySQL database
-TODO
+First, download the Docker image:
+
+> docker pull ghcr.io/peter-szrnka/give-my-secret:latest
+
+Download the following files:
+- [env-mysql.txt](https://github.com/peter-szrnka/give-my-secret/blob/main/batch-files/db-authentication/env-mysql.txt)
+- [docker-compose.yml](https://github.com/peter-szrnka/give-my-secret/blob/main/batch-files/ldap-authentication/docker-compose.yml)
+
+Open a command line and run the following command:
+
+> docker compose --env-file env-mysql.txt -p give-my-secret up -d
 
