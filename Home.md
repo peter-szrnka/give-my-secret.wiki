@@ -5,6 +5,8 @@ Give My Secret( or GMS) helps you to handle these text based passwords in one ap
 
 GMS provides a simple REST API that you can call with your other systems to query your secrets.
 
+![image](https://user-images.githubusercontent.com/8747465/215268993-9b8c0a67-48bf-45f8-8676-2df79bfaaf2e.png)
+
 # Main features
 - Text based secret/password/credential storage
 - REST API to query the secrets from your local instance
