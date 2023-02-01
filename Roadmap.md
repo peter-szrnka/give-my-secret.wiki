@@ -63,3 +63,4 @@ All input forms should be enhanced with additional validation.
 - [FRONTEND] Api should not return the keystore’s confidental data(alias,etc.). Instead, implement a reusable component that queries the right backend service :question_mark:
 - [FRONTEND] Create a “Generate API key” button
 - [FRONTEND] Create Cookie manager dialog
+- [FRONTEND] [BUG] Should not validate user credential for an existing user
