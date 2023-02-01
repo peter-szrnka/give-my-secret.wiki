@@ -58,9 +58,9 @@ All input forms should be enhanced with additional validation.
 # Low priority tasks
 - Support databases: Oracle
 - [FRONTEND] Add “Create new API key, keystore, secret” panel to the home page. This will navigate to the right page. :question_mark:
-- [FRONTEND] Add “Number of api keys,keystores,secrets created by users” panel to the home page to display stats for admins. :question_mark:
-- [FRONTEND] Reusable frontend component that activates/disables the entity status :question_mark: (block and check icons)
-- [FRONTEND] Api should not return the keystore’s confidental data(alias,etc.). Instead, implement a reusable component that queries the right backend service :question_mark:
-- [FRONTEND] Create a “Generate API key” button
-- [FRONTEND] Create Cookie manager dialog
+- [FRONTEND] Add “Number of api keys,keystores,secrets created by users” panel to the home page to display stats for admins. ❓ 
+- [FRONTEND] Reusable frontend component that activates/disables the entity status ❓ (block and check icons)
+- [FRONTEND] Api should not return the keystore’s confidental data(alias,etc.). Instead, implement a reusable component that queries the right backend service ❓ 
+- ~[FRONTEND] Create a “Generate API key” button~ 🆗 
+- [FRONTEND] Create Cookie manager dialog for european users
 - [FRONTEND] [BUG] Should not validate user credential for an existing user
