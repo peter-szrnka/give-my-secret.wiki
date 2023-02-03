@@ -9,8 +9,6 @@ A separate keystore is required to setup a secure, HTTPS based GMS instance.
 ## Create a default keystore*
 Default keystore is required to encrypt/decrypt some sensitive data stored in database, like the user's aliases and credentials.
 
-> TBD
-
 ## Create a keystore folder*
 You have to create a folder( ofc with the right permissions!) to store the keystores uploaded by your users. This folder will be passed to the Docker container as a property, so **no user data will be stored inside the GMS Docker container**.
 
