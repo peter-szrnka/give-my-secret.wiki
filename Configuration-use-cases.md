@@ -4,11 +4,12 @@ On this page you can read a few use cases how Give My Secret can be configured a
 ## Create a Keystore for SSL*
 A separate keystore is required to setup a secure, HTTPS based GMS instance.
 
-TODO Continue
+> keytool -genkeypair -alias gms -keyalg RSA -keysize 2048 -storetype PKCS12 -keystore gms.p12 -validity 3650
 
 ## Create a default keystore*
 Default keystore is required to encrypt/decrypt some sensitive data stored in database, like the user's aliases and credentials.
-TODO Continue
+
+> TBD
 
 ## Create a keystore folder*
 You have to create a folder( ofc with the right permissions!) to store the keystores uploaded by your users. This folder will be passed to the Docker container as a property, so **no user data will be stored inside the GMS Docker container**.
